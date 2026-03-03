@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Product preview card component</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet"> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <div class="card">
+           <picture>
+             <source media="(max-width:600px)" srcset="./images/image-product-mobile.jpg">
+             <img src="./images/image-product-desktop.jpg" alt="perfume">
+           </picture>
+       <section>
+           <div class="header">
+                <span class="pro"> PERFUME</span>
+                
+           </div>
+            <div class="heading">
+                 <h1>Gabrielle Essence Eau De Parfum</h1>
+            </div>
+            <div class="para">
+                 <p>A floral, solar and voluptuous interpretation composed by Olivier Polge, 
+                  Perfumer-Creator for the House of CHANEL.</p>
+            </div>
+             <div class="pri">
+                  <span class="actual-pric">$149.99</span>
+                  <span class="old">$169.99</span>
+               </div> 
+                <div class="btn">
+                
+                <button><i class="ri-shopping-cart-2-line"></i>  Add to Cart</button>
+               </div>
+       </section>    
+           
+          
+    </div>
+        <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Fariha Zehra</a>.
+  </div>
+  </main>
+ 
+  
+ 
+</body>
+</html>
